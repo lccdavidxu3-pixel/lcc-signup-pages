@@ -1,0 +1,5 @@
+# 只發布這兩個報名頁，資料夾裡其他專案一律不上傳
+/*
+!/.gitignore
+!/lcc-trial.html
+!/lcc-seminar.html
